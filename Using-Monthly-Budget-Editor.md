@@ -1,5 +1,3 @@
-# Using Monthly Budget Editor
-
 1. Install the extension per the instructions in the [readme](https://github.com/jerrymjones/MonthlyBudgetEditor/blob/main/README.md) file.
 
 2. In Moneydance, go to **Tools > Budget Manager** and create a new monthly budget. Enter a name for the budget and select Monthly for the Period then click Create. Although not strictly necessary, it's always best to start off with a new empty budget before using this extension otherwise unexpected results could occur.

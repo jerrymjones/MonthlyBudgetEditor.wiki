@@ -13,7 +13,7 @@ which correctly handles negative budget amounts (More about that later).
 
 * Only monthly budgets can be used with this extension. The budget must have been created in the Moneydance user interface as there is no way at present to create a new one in the Monthly Budget Editor.
 * Only calendar year budgets are supported. If there is enough interest I may consider adding fiscal year support but that will complicate the code quite a bit.
-* Mixed currencies are also not supported and in fact I have only tested this using US dollars. It should work with other currencies but when problems are found, please submit an issue with details.
+* Mixed currencies are also not supported and in fact I have only tested this using US dollars. It should work with other currencies but when problems are found, please submit an [issue](https://github.com/jerrymjones/MonthlyBudgetEditor/issues) with details.
 * I originally planned to have a screen to select the categories to budget but I found I really didn't need one. If you don't want to enter budget data for a category just leave the amounts set to 0. Categories that are hidden or inactive will not be presented for budgeting.
 * Categories with children are assumed to be roll-up categories and they cannot be edited. The totals that appear in these cells are not written to the Moneydance budget.
 
@@ -45,6 +45,10 @@ which correctly handles negative budget amounts (More about that later).
 The rollover balance selections will set the previous cell(s) to the actual spending for those months and then add or subtract and balance to the selected cell keeping the overall budget total for the category the same. This may result in a negative budget amount that will not be shown correctly in the built-in Moneydance reports and budget bars. There also may be times where you get a refund or partial refund for an expense earlier in the year. Rather than going back and updating the budget for the time of the original expense, you can enter a negative amount later in the year to cover the refund amount. You may want to consider using my companion extension called [Monthly Budget Report](https://github.com/jerrymjones/MonthlyBudgetReport/wiki) which correctly handles negative budget amounts.
 
 7. After changing the budget you must click the **Save** button to actually update the Moneydance budget. If you click **Cancel** you will get one more chance to select **Yes** to save the changes, **No** to cancel the changes, or **Cancel** to return to the Budget Editor window.
+
+# Submitting Issues
+
+Submit an [issue](https://github.com/jerrymjones/MonthlyBudgetEditor/issues).
 
 # Acknowledgements
 

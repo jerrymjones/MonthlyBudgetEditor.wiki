@@ -1,5 +1,7 @@
 # Introducing Monthly Budget Editor
 
+![Budget Editor Window](https://user-images.githubusercontent.com/19445409/216475888-d28c8ecf-8a73-4239-8c46-e033ca9f88d7.png)
+
 Monthly Budget Editor is an extension for the [Moneydance](https://moneydance.com/)
 Personal Finance app to help you easily enter monthly budget amounts for a year to keep track of how 
 well you are meeting your monthly spending goals. The extension includes the ability to initialize a new 
@@ -27,9 +29,7 @@ which correctly handles negative budget amounts (More about that later).
 
 3. Select **Extensions > Monthly Budget Editor** to open the budget editor window.
 
-![Budget Editor Window](https://user-images.githubusercontent.com/19445409/216475888-d28c8ecf-8a73-4239-8c46-e033ca9f88d7.png)
-
-4. Be sure the correct budget and year is selected at the top of the window. Be sure to select the correct ones if not.
+4. Be sure the desired budget and year are selected at the top of the window.
 
 5. If you want to initialize the budget with last year's budget or actual spending, now is a good time to do that. Select **Initialize Budget** followed by either **Copy prior year's budget** or **Use prior year's actuals** as you wish. You can also Cancel the initialization and return to the main menu.
 

@@ -1,3 +1,14 @@
+# Introducing Monthly Budget Editor
+
+Monthly Budget Editor is an extension for the [Moneydance](https://moneydance.com/)
+Personal Finance app to help you easily enter monthly budget amounts for a year to keep track of how 
+well you are meeting your monthly spending goals. The extension includes the ability to initialize a new 
+budget from the prior year's budget or actual spending as well as extensive pop up menu support to easily
+enter or update values for each spending category and month.
+
+Monthly Budget Editor is a companion to to my [Monthly Budget Report](https://github.com/jerrymjones/MonthlyBudgetReport) 
+which correctly handles negative budget amounts (More about that later).
+
 # Using Monthly Budget Editor
 
 1. Install the extension per the instructions in the [readme](https://github.com/jerrymjones/MonthlyBudgetEditor/blob/main/README.md) file.
@@ -23,7 +34,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;  
 ![Totals popup](https://user-images.githubusercontent.com/19445409/216482765-511d8937-2e2c-4247-addb-f09039053168.png)  
 &nbsp;&nbsp;&nbsp;&nbsp;  
-The rollover balance selections will set the previous cell(s) to the actual spending for those months and then add or subtract and balance to the selected cell keeping the overall budget total for the category the same. This may result in a negative budget amount that will not be shown correctly in the built-in Moneydance reports and budget bars. You may want to consider using my companion extension called [Monthly Budget Report](https://github.com/jerrymjones/MonthlyBudgetReport/wiki) which correctly handles negative budget amounts.
+The rollover balance selections will set the previous cell(s) to the actual spending for those months and then add or subtract and balance to the selected cell keeping the overall budget total for the category the same. This may result in a negative budget amount that will not be shown correctly in the built-in Moneydance reports and budget bars. There also may be times where you get a refund or partial refund for an expense earlier in the year. Rather than going back and updating the budget for the time of the original expense, you can enter a negative amount later in the year to cover the refund amount. You may want to consider using my companion extension called [Monthly Budget Report](https://github.com/jerrymjones/MonthlyBudgetReport/wiki) which correctly handles negative budget amounts.
 
 7. After changing the budget you must click the **Save** button to actually update the Moneydance budget. If you click **Cancel** you will get one more chance to select **Yes** to save the changes, **No** to cancel the changes, or **Cancel** to return to the Budget Editor window.
  

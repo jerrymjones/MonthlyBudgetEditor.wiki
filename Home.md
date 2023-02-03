@@ -11,4 +11,19 @@
 ![Budget Editor Window](https://user-images.githubusercontent.com/19445409/216475888-d28c8ecf-8a73-4239-8c46-e033ca9f88d7.png)
 
 4. Be sure the correct budget and year is selected at the top of the window. Be sure to select the correct ones if not.
+
+5. If you want to initialize the budget with last year's budget or actual spending, now is a good time to do that. Select **Initialize Budget** followed by either **Copy prior year's budget** or **Use prior year's actuals** as you wish. You can also Cancel the initialization and return to the main menu.
+
+![Initialize Budget](https://user-images.githubusercontent.com/19445409/216481006-7b6d7f2a-298c-4cf6-a0e4-f9e4c446c720.png)
+
+6. In the main window, the blue and blue-green cells are not editable as they are the roll up totals of the "children" below them. The remaining cells can be clicked on and edited to set a monthly budget amount for that month and budget category. To speed up data entry, you can tab between the editable cells. You can also right click on any of the editable cells as well as the totals column on the right to bring up a popup menu for special operations you can perform on the cell.  
+&nbsp;&nbsp;&nbsp;&nbsp;  
+![Normal Popup](https://user-images.githubusercontent.com/19445409/216482802-3638b094-045f-4572-9524-e22b7061d623.png) 
+&nbsp;&nbsp;&nbsp;&nbsp;  
+&nbsp;&nbsp;&nbsp;&nbsp;  
+![Totals popup](https://user-images.githubusercontent.com/19445409/216482765-511d8937-2e2c-4247-addb-f09039053168.png)  
+&nbsp;&nbsp;&nbsp;&nbsp;  
+The rollover balance selections will set the previous cell(s) to the actual spending for those months and then add or subtract and balance to the selected cell keeping the overall budget total for the category the same. This may result in a negative budget amount that will not be shown correctly in the built-in Moneydance reports and budget bars. You may want to consider using my companion extension called [Monthly Budget Report](https://github.com/jerrymjones/MonthlyBudgetReport/wiki) which correctly handles negative budget amounts.
+
+7. After changing the budget you must click the **Save** button to actually update the Moneydance budget. If you click **Cancel** you will get one more chance to select **Yes** to save the changes, **No** to cancel the changes, or **Cancel** to return to the Budget Editor window.
  

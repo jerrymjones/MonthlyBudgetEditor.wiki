@@ -18,7 +18,7 @@ which also works properly with negative budget amounts.
 * Only calendar year budgets are supported. If there is enough interest I may consider adding fiscal year support but that will complicate the code quite a bit.
 * Mixed currencies are also not supported and in fact I have only tested this using US dollars. It should work with other currencies but when problems are found, please submit an [issue](https://github.com/jerrymjones/MonthlyBudgetEditor/issues) with details.
 * I originally planned to have a screen to select the categories to budget but I found I really didn't need one. If you don't want to enter budget data for a category just leave the amounts set to 0. Categories that are hidden or inactive will not be presented for budgeting.
-* Categories with children are assumed to be roll-up categories and they cannot be edited. The totals that appear in these cells are not written to the Moneydance budget.
+* Categories with children are assumed to be roll-up categories and they cannot be edited. The totals that appear in these cells are not written to the Moneydance budget. See the [Philosophy](https://github.com/jerrymjones/MonthlyBudgetEditor/wiki/Philosophy) section below.
 * This extension works best if your computer has at least a 1280 x 720 minimum display resolution.
 
 # Using Monthly Budget Editor
@@ -47,6 +47,10 @@ which also works properly with negative budget amounts.
 The rollover balance selections will set the previous cell(s) to the actual spending for those months and then add or subtract and balance to the selected cell keeping the overall budget total for the category the same. This may result in a negative budget amount that will not be shown correctly in the built-in Moneydance reports and budget bars. There also may be times where you get a refund or partial refund for an expense earlier in the year. Rather than going back and updating the budget for the time of the original expense, you can enter a negative amount later in the year to cover the refund amount. You may want to consider using my companion extensions called [Monthly Budget Report](https://github.com/jerrymjones/MonthlyBudgetReport/wiki) and [Monthly Budget Bars](https://github.com/jerrymjones/MonthlyBudgetBars/wiki) which correctly handle negative budget amounts.
 
 7. After changing the budget you must click the **Save** button to actually update the Moneydance budget. If you click **Cancel** you will get one more chance to select **Yes** to save the changes, **No** to cancel the changes, or **Cancel** to return to the Budget Editor window.
+
+# Philosophy
+
+Whenever a category has children, I assume this category to be a roll-up (or totals) category for the children below it. Transactions should not be assigned to a parent category because the children below it provide an additional level of detail when transactions are assigned to them, otherwise, the parent wouldn’t need to have children. The parent budget is just the sum of the  budgets below it, you can’t edit parent budget values in *Monthly Budget Editor* and you will get unexpected results if you edit these in the default Moneydance budget editor. Monthly budget Report and Monthly Budget Bars will correctly total transactions assigned to parent categories but you really should avoid assigning transactions to a parent category.
 
 # Submitting Issues
 

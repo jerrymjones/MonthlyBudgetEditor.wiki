@@ -10,7 +10,7 @@ enter or update values for each spending category and month.
 
 Monthly Budget Editor is a companion to to my [Monthly Budget Report](https://github.com/jerrymjones/MonthlyBudgetReport) 
 which correctly handles negative budget amounts (More about that later). I have also created [Monthly Budget Bars](https://github.com/jerrymjones/MonthlyBudgetBars) another companion that creates a Summary Page widget
-which also works properly with negative budget amounts.
+which also works properly with negative budget amounts. This extension like the others, fully supports mixed currencies. 
 
 # Known Limitations
 
@@ -28,7 +28,7 @@ which also works properly with negative budget amounts.
 
 ![Create a new budget](https://user-images.githubusercontent.com/19445409/216474062-961ba666-4da8-4e7a-b449-2a15d5c76c43.png)
 
-3. Select **Extensions > Monthly Budget Editor** to open the budget editor window.
+3. Select **Extensions > Monthly Budget Editor** to open the budget editor window. When selected, **Use the category currency for values** will show each category in the currency selected for that category. When you edit values they will be entered in the category currency. If not selected, any categories set to use a different currency will be converted to the base currency before being displayed. You will also then enter the budget values in the base currency.
 
 4. Be sure the desired budget and year are selected at the top of the window.
 
@@ -36,7 +36,11 @@ which also works properly with negative budget amounts.
 
 ![Initialize Budget](https://user-images.githubusercontent.com/19445409/216481006-7b6d7f2a-298c-4cf6-a0e4-f9e4c446c720.png)
 
-6. In the main window, the blue and blue-green cells are not editable as they are the roll up totals of the "children" below them. The remaining cells can be clicked on and edited to set a monthly budget amount for that month and budget category. To speed up data entry, you can tab between the editable cells. You can also right click on any of the editable cells as well as the totals column on the right to bring up a popup menu for special operations you can perform on the cell.  
+6. In the main window, the blue and blue-green cells are not editable as they are the roll up totals of the "children" below them. The remaining cells can be clicked on and edited to set a monthly budget amount for that month and budget category.
+
+When entering budget values - Digit group separators can be commas, periods or spaces. However, it's not necessary to include digit group separators. Decimal points can be commas or periods. A decimal point is optional but if included it must be within the maximum number of decimal places for the currency involved. Most currencies allow either 0 or 2 decimal places. "1", "2.", "1.2" or "1.23" would be valid amounts but "1.234" would assume the period is a digit separator and the value 1234 would be saved for the budget value.
+
+To speed up data entry, you can tab between the editable cells. You can also right click on any of the editable cells as well as the totals column on the right to bring up a popup menu for special operations you can perform on the cell.  
 &nbsp;&nbsp;&nbsp;&nbsp;  
 ![Normal Popup](https://user-images.githubusercontent.com/19445409/216482802-3638b094-045f-4572-9524-e22b7061d623.png) 
 &nbsp;&nbsp;&nbsp;&nbsp;  

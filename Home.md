@@ -30,7 +30,17 @@ which also works properly with negative budget amounts. This extension like the 
 
 3. Select **Extensions > Monthly Budget Editor** to open the budget editor window. When selected, **Use the category currency for values** will show each category in the currency selected for that category. When you edit values they will be entered in the category currency. If not selected, any categories set to use a different currency will be converted to the base currency before being displayed. You will also then enter the budget values in the base currency.
 
-4. Be sure the desired budget and year are selected at the top of the window.
+4. Be sure the desired budget and year are selected at the top of the window. Also set the **Use the category currency for values** checkbox as desired.
+
+![Budget Editor Settings](https://user-images.githubusercontent.com/19445409/226143661-36682eb5-4819-43ab-a966-a5ad886dea83.png)
+
+If **Use the category currency for values** is not checked, all budget values will be entered and displayed in the base currency as shown below.
+
+![Budget Editor using base currency](https://user-images.githubusercontent.com/19445409/226143667-40b6083f-4758-409e-a9db-eefe3577fc47.png)
+
+If **Use the category currency for values** is checked, all budget values will be entered and displayed in the currency selected for each category.
+
+![Budget Editor using category currency](https://user-images.githubusercontent.com/19445409/226143668-fc2a3a3d-6805-4623-9308-f5ac53cf4bcd.png)
 
 5. If you want to initialize the budget with last year's budget or actual spending, now is a good time to do that. Select **Initialize Budget** followed by either **Copy prior year's budget** or **Use prior year's actuals** as you wish. You can also Cancel the initialization and return to the main menu.
 

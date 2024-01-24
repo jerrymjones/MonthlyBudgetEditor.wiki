@@ -1,5 +1,7 @@
 # Introducing Monthly Budget Editor
 
+## WARNING! As of 1/1/2024 I am no longer maintaining this code. It is freely available for someone else to pick up and maintain.
+
 ![Budget Editor Window](https://user-images.githubusercontent.com/19445409/216475888-d28c8ecf-8a73-4239-8c46-e033ca9f88d7.png)
 
 Monthly Budget Editor is an extension for the [Moneydance](https://moneydance.com/)
